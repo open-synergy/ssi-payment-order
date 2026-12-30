@@ -18,12 +18,12 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[ssi_batch_payment_request_work_log](ssi_batch_payment_request_work_log/) | 14.0.1.1.0 |  | Batch Payment Request - Work Log Integration
-[ssi_payment_order](ssi_payment_order/) | 14.0.1.7.0 |  | Payment Order
-[ssi_payment_order_bank_cash_voucher](ssi_payment_order_bank_cash_voucher/) | 14.0.1.1.0 |  | Payment Order + Cash Bank Voucher
-[ssi_payment_order_cheque_voucher](ssi_payment_order_cheque_voucher/) | 14.0.1.2.0 |  | Payment Order + Cheque Voucher
-[ssi_payment_order_operating_unit](ssi_payment_order_operating_unit/) | 14.0.1.1.0 |  | Payment Order + Operating Unit
-[ssi_payment_order_work_log](ssi_payment_order_work_log/) | 14.0.1.1.0 |  | Payment Order - Work Log Integration
+[ssi_batch_payment_request_work_log](ssi_batch_payment_request_work_log/) | 14.0.1.1.1 |  | Batch Payment Request - Work Log Integration
+[ssi_payment_order](ssi_payment_order/) | 14.0.1.7.1 |  | Payment Order
+[ssi_payment_order_bank_cash_voucher](ssi_payment_order_bank_cash_voucher/) | 14.0.1.1.1 |  | Payment Order + Cash Bank Voucher
+[ssi_payment_order_cheque_voucher](ssi_payment_order_cheque_voucher/) | 14.0.1.2.1 |  | Payment Order + Cheque Voucher
+[ssi_payment_order_operating_unit](ssi_payment_order_operating_unit/) | 14.0.1.1.1 |  | Payment Order + Operating Unit
+[ssi_payment_order_work_log](ssi_payment_order_work_log/) | 14.0.1.1.1 |  | Payment Order - Work Log Integration
 
 [//]: # (end addons)
 
